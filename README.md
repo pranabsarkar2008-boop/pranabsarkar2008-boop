@@ -13,7 +13,7 @@ I am a Senior Product Management and Digital Transformation professional with 16
 
 My expertise lies in connecting business strategy with technology, engineering, customer experience, and operational excellence.
 
-I have worked with global retail and travel technology organizations, including Michaels, The Body Shop, Kiehl's, and Fareportal.
+I have worked with global retail and travel technology organizations, including Techblocks (for North American e-com & Retail Client), Quest Retail (for The Body Shop & Kiehl's), and Fareportal.
 I also bring 5+ years of specialized domain experience in Merchant Chargebacks, Airline Chargebacks, Airline Debit Memos (ADM), Airline Credit Notes, Credit Card Verification (CCV), Credit Card Decline (CCD), Payment Dispute Management, Financial Reconciliation and Intelligent Payment Operations Automation.
 
 - Open to Work | Immediate Joiner
@@ -69,7 +69,7 @@ I also bring 5+ years of specialized domain experience in Merchant Chargebacks, 
 
 ## 💼 Professional Experience
 
-### Techblocks — Michaels, USA & Canada
+### Techblocks — North American Retail Client (USA & Canada)
 **Senior Product Manager**  
 September 2023 – December 2026
 
