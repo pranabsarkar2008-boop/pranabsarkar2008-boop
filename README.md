@@ -1,193 +1,194 @@
-# Hi, I'm Pranab Sarkar 👋
+# Hi, I'm Pranab Sarkar
 
-## Senior Product Manager | Product Engineering Manager | Digital Transformation
+## Senior Product Manager | Technical Product & Engineering Leadership | Digital Transformation
 
 ![Experience](https://img.shields.io/badge/Experience-16%2B%20Years-blue)
-![Availability](https://img.shields.io/badge/Availability-Immediate%20Joiner-brightgreen)
 ![Certification](https://img.shields.io/badge/Certification-CSPO-orange)
-![Location](https://img.shields.io/badge/Location-New%20Delhi%2C%20India-blue)
+![Availability](https://img.shields.io/badge/Availability-Immediate%20Joiner-brightgreen)
+![Portfolio](https://img.shields.io/badge/Portfolio-15%20Case%20Studies-blue)
+![Location](https://img.shields.io/badge/Location-India-blue)
 
-## 🚀 About Me
+[LinkedIn](https://www.linkedin.com/in/pranab-sarkar-0b588446/) | [Product Portfolio](https://github.com/pranabsarkar2008-boop/product-management-portfolio) | [Email Me](mailto:pranab.sarkar2008@gmail.com)
 
-I am a Senior Product Management and Digital Transformation professional with 16+ years of experience delivering scalable digital products, enterprise platforms, customer experiences, and intelligent automation solutions across North American and Asian markets.
+---
 
-My expertise lies in connecting business strategy with technology, engineering, customer experience, and operational excellence.
+## About Me
 
-I have worked with global retail and travel technology organizations, including Techblocks (for North American e-com & Retail Client), Quest Retail (for The Body Shop & Kiehl's), and Fareportal.
-I also bring 5+ years of specialized domain experience in Merchant Chargebacks, Airline Chargebacks, Airline Debit Memos (ADM), Airline Credit Notes, Credit Card Verification (CCV), Credit Card Decline (CCD), Payment Dispute Management, Financial Reconciliation and Intelligent Payment Operations Automation.
+I am a Product Management and Digital Transformation professional with 16+ years of industry experience across Travel & Technology, E-commerce, Omnichannel Retail, Enterprise Platforms, Payments and Intelligent Automation.
 
-- Open to Work | Immediate Joiner
-- Last Working Day: 8 December 2026
-- Based in New Delhi, India
-- Open to Remote, Hybrid, Work from Office 
-- Available for Full-Time, Contract and Freelance Consulting
+My expertise lies in bridging business strategy, product innovation, technology, engineering and customer experience to deliver scalable solutions and measurable business value.
 
-## 🎯 Core Expertise
+My career spans Techblocks, Quest Retail (The Body Shop & Kiehl's), and Fareportal, with experience supporting North American and Asian markets.
 
-- Product Strategy, Vision and Roadmap
-- Product Discovery and Go-to-Market Strategy
-- Technical Product Management
-- Product Engineering Leadership
-- Digital Transformation
-- AI, Agentic AI and Intelligent Automation
-- B2B and B2C Enterprise Platforms
-- E-commerce and Omnichannel Retail
-- Travel Technology and FinTech
-- Merchant & Airline Chargeback Management
-- Airline Debit Memo (ADM) & Credit Note Management
-- Credit Card Verification (CCV)
-- Credit Card Decline (CCD) Management
-- Payment Dispute & Resolution Management
-- Financial Reconciliation
-- Chargeback Process Automation & RPA
-- Airline Financial Operations
-- Payment Gateway Integrations
-- Loyalty and Rewards Management
-- POS, Self-Checkout and Order Management
-- API Ecosystems and Microservices
-- Cloud and Headless Commerce
-- Agile and Scrum Product Delivery
-- Product Analytics and Conversion Optimization
-- Stakeholder and Cross-functional Management
+I bring a combination of strategic product leadership, technical product management, business domain expertise and cross-functional execution capabilities.
 
-## 📈 Selected Business Achievements
+---
 
-| Business Outcome | Reported Impact |
-|---|---:|
-| Returns and Refund Automation | $2M+ Annual Savings |
+## Explore My Product Management Portfolio
+
+### [15 Product Management Case Studies](https://github.com/pranabsarkar2008-boop/product-management-portfolio)
+
+Anonymized professional case studies and solution concepts covering enterprise platforms, product modernization, system architecture, API integrations, business process automation and product strategy.
+
+### Interactive Product Management Workspace
+
+| Portfolio View | Capabilities Demonstrated |
+|---|---|
+| [Strategic Product Roadmap](https://github.com/users/pranabsarkar2008-boop/projects/1/views/1) | Product strategy, strategic planning and timelines |
+| [Product Backlog & Prioritization](https://github.com/users/pranabsarkar2008-boop/projects/1/views/2) | Business value, priority and effort estimation |
+| [Agile Delivery & Execution](https://github.com/users/pranabsarkar2008-boop/projects/1/views/3) | Kanban workflow and product delivery governance |
+
+---
+
+## Core Expertise
+
+| Capability | Areas of Expertise |
+|---|---|
+| Product Leadership | Vision, Strategy, Roadmap, OKRs, Product Lifecycle |
+| Technical Product Management | APIs, Microservices, Architecture, Integrations |
+| Product Discovery | Customer Journeys, PRDs, BRDs, MVP Planning |
+| Product Delivery | Agile, Scrum, Backlog, UAT, GTM, Release Management |
+| Digital Commerce | E-commerce, Headless Commerce, Marketplace |
+| Omnichannel Retail | POS, Self-Checkout, OMS, Store Technology |
+| Travel Technology | GDS, Booking, Ticketing, Refunds, Exchanges |
+| Payments & FinTech | Payment Gateways, Fraud, Chargebacks, Reconciliation |
+| AI & Automation | RPA, Conversational AI, Agentic AI Evaluation |
+| Digital Transformation | Cloud Modernization, Platform Migration, Cost Optimization |
+| Product Analytics | KPIs, Funnel Analysis, Conversion, ROI |
+| Leadership | Stakeholder Management, Vendor Management, Cross-functional Teams |
+
+---
+
+## Selected Business Impact
+
+Selected outcomes reported from my professional experience:
+
+| Business Initiative | Reported Outcome |
+|---|---|
+| Returns & Refund Automation | $2M+ Annual Savings |
 | Tax-Exempt Process Automation | $300K Annual Savings |
-| Self-Checkout Customer Engagement | +17% |
-| Self-Checkout Conversion | +9% |
-| Headless Commerce Conversion | +15% |
-| Website Load Time Improvement | 20% Faster |
-| AI-Driven Personalization Conversion | +13% |
-| Average Order Value Improvement | +15% |
-| Chargeback and Memo Resolution Automation | 85% |
-| Credit Card Decline Reduction | 23% |
-| Flexible Cancellation Booking Growth | +35% |
-| Loyalty Membership Growth | 1M+ Annually |
+| Self-Checkout Customer Engagement | 17% Improvement |
+| Self-Checkout Conversion | 9% Improvement |
+| Headless Commerce Conversion | 15% Improvement |
+| Website Performance | 20% Faster Load Time |
+| AI-Driven Personalization | 13% Conversion Improvement |
+| Average Order Value | 15% Improvement |
+| Chargeback & Memo Resolution | 85% Automation |
+| Credit Card Decline | 23% Reduction |
+| Flexible Cancellation | 35% Booking Growth |
+| Loyalty Membership | 1M+ Annual Growth |
 
-## 💼 Professional Experience
+---
+
+## Professional Experience
 
 ### Techblocks — North American Retail Client (USA & Canada)
-**Senior Product Manager**  
+
+**Senior Product Manager | Product Manager**
+
 September 2023 – December 2026
 
-- Omnichannel retail product strategy and delivery
-- Legacy POS modernization and headless POS migration
-- Self-checkout product development
-- Canadian loyalty program transformation
-- Contentstack CMS integration
-- Manhattan OMS and ship-from-store enablement
-- Feedonomics and Amazon marketplace integrations
-- Custom Framing and Artistree modernization
-- Marketplace refund and return-to-store automation
-- Same-day delivery improvements
-- Payment and checkout experience optimization
+- Enterprise product strategy and roadmap management.
+- POS and Self-Checkout modernization.
+- Omnichannel order management and fulfillment.
+- Manhattan OMS and Ship-from-Store integration.
+- Contentstack CMS-driven customer experiences.
+- Customer loyalty and rewards transformation.
+- Feedonomics and Amazon Marketplace integration.
+- Custom Framing and Artistree store technology.
+- Payment, refund and return-to-store automation.
+- AI use case evaluation and intelligent automation.
 
 ### Quest Retail — The Body Shop & Kiehl's
-**Product Head | Product & Project Lead**  
-February 2022 – September 2023
 
-- Digital commerce strategy and transformation
-- Magento and headless commerce modernization
-- Mobile and web customer experience optimization
-- AI-powered search and product recommendations
-- Clerk.io personalization
-- Loyalty and customer engagement platforms
-- Payment gateway integrations
-- Product roadmap and cross-functional leadership
+**Head of Product | Product & Project Lead**
 
+2022 – 2023
+
+- Digital commerce strategy and transformation.
+- Magento PWA and headless commerce migration.
+- Mobile application and web experience development.
+- Customer loyalty and omnichannel engagement.
+- AI-powered search and personalization.
+- Cloud transformation and cost optimization.
+- Enterprise system and payment gateway integrations.
+- Technology vendor and cross-functional delivery management.
 
 ### Fareportal — Global Travel Technology
-**Associate Product Manager | Senior Product Analyst | Product Analyst**  
-September 2009 – February 2022
 
-- Flight and hotel booking products
-- Travel payments and financial operations
-- Airline cancellation, refund and exchange workflows
-- Merchant chargeback and debit memo automation
-- RPA and intelligent process automation
-- Credit card verification and decline management
-- Buy Now, Pay Later integrations
-- Customer loyalty and engagement
-- B2B SaaS and enterprise process automation
-- 5+ years of specialized experience in merchant and airline payment operations
-- Merchant Chargeback & Airline Chargeback Management
-- Airline Debit Memo (ADM) and Airline Credit Note Management
-- Credit Card Verification (CCV) and Credit Card Decline (CCD)
-- Payment Dispute Resolution and Financial Reconciliation
-- RPA-enabled Chargeback and Debit Memo Automation
-- Payment Risk Management and Operational Optimization
-- Achieved 85% automation in chargeback and memo resolution workflows
+**Associate Product Manager | Senior Product Analyst | Earlier Operations Leadership Roles**
 
-## 🤖 AI & Intelligent Automation
+2009 – 2022
 
-My areas of expertise and exploration include:
+- Travel technology and enterprise product management.
+- Flight, hotel, car rental and insurance workflows.
+- Sabre and Amadeus GDS integrations.
+- Airline refunds, cancellations and ticket exchanges.
+- Merchant and airline chargeback management.
+- Airline Debit Memo and Credit Note management.
+- Credit Card Verification and Decline management.
+- Payment dispute resolution and financial reconciliation.
+- RPA and business process automation.
+- Revenue recovery and operational optimization.
 
-- Agentic AI for intelligent order routing
-- AI-powered product recommendations
-- Customer service and payment chatbots
-- Automated refunds and exchanges
-- Robotic Process Automation (RPA)
-- Chargeback and debit memo automation
-- AI-assisted knowledge management
-- Intelligent retail and operational workflows
+---
 
-## 🛠️ Technology & Tools
+## Technology & Platform Exposure
 
-### Product Management & Design
-Jira | Confluence | Figma | Balsamiq | Draw.io | Agile | Scrum
+| Category | Platforms & Tools |
+|---|---|
+| Product Management | Jira, Confluence, GitHub Projects |
+| Design & Documentation | Figma, Balsamiq, Draw.io |
+| E-commerce | Magento, PWA, Shopify |
+| CMS | Contentstack |
+| Order Management | Manhattan OMS, Vinculum |
+| Marketplace | Amazon Seller Central, Feedonomics |
+| Customer Engagement | Clerk.io, EasyRewardz, CleverTap, Bazaarvoice |
+| Store Technology | POS, Self-Checkout, mARTi, Seuic |
+| Travel Technology | Sabre, Amadeus, GDS |
+| Payments | American Express, JPMorgan Chase, PayPal, Razorpay, Paytm, Affirm |
+| Automation | Automation Anywhere, RPA |
+| Analytics | SQL, Power BI, Google Analytics, Quantum Metric, Snowplow |
+| Cloud | AWS, Microsoft Azure, Google Cloud |
+| Architecture | REST APIs, Microservices, Headless Architecture |
 
-### E-commerce & Retail
-Magento PWA | Contentstack | Manhattan OMS | Vinculum | Feedonomics | Amazon Seller Central | POS | Self-Checkout | mARTi
+---
 
-### AI, Personalization & Customer Engagement
-Clerk.io | SearchTap | CleverTap | EasyRewardz | Firework | Bazaarvoice
+## AI & Intelligent Automation
 
-### Payments & FinTech
-Affirm | Chase Payment Gateway | Razorpay | Paytm | BNPL | Merchant Chargebacks | Airline Chargebacks | Airline Debit Memos (ADM) | Airline Credit Notes | CCV | CCD | Payment Disputes | Financial Reconciliation | RPA | Payment Automation
+My experience and areas of ongoing exploration include:
 
-### Data & Analytics
-SQL | Power BI | Google Analytics | Quantum Metric | Snowplow | Product Analytics | Funnel Analysis
+- Agentic AI for intelligent order routing.
+- AI-powered product search and recommendations.
+- Conversational AI and customer service automation.
+- Automated refunds and exchanges.
+- Robotic Process Automation (RPA).
+- Chargeback and debit memo automation.
+- AI-assisted product discovery and knowledge management.
+- Responsible AI and human-in-the-loop workflows.
 
-### Architecture & Integration
-REST APIs | Microservices | AWS Cloud | Headless Architecture | System Integration | Enterprise Platforms
+---
 
-## 📂 Product Portfolio & Case Study Topics
+## Consulting & Freelance Services
 
-1. Omnichannel POS Modernization
-2. Self-Checkout and Loyalty Integration
-3. Agentic AI-Based Order Routing
-4. Manhattan OMS and Ship-from-Store
-5. Headless E-commerce Transformation
-6. AI-Powered Product Recommendations
-7. Merchant Chargeback RPA Automation
-8. Travel Refund and Cancellation Automation
-9. Marketplace and Amazon Integration
-10. Payment Gateway and BNPL Integration
-11. Enterprise Customer Loyalty Platform
-12. Custom Framing Digital Transformation
+Available for independent consulting, contract engagements and fractional product leadership.
 
-Case studies will focus on business problems, product strategy, customer journeys, solution architecture, implementation approaches, KPIs and business outcomes.
+| Service | Deliverables |
+|---|---|
+| Product Strategy | Product Vision, Roadmaps, Business Cases |
+| Fractional Product Management | Product Ownership and Strategic Direction |
+| Product Documentation | PRDs, BRDs, User Stories, Acceptance Criteria |
+| MVP Development Planning | Discovery, Scope, Prioritization |
+| Project & Program Management | Delivery Plans, Milestones, Governance |
+| E-commerce Consulting | Shopify, Digital Commerce, Omnichannel Strategy |
+| Technical Product Consulting | API Integration and Architecture Planning |
+| AI & Automation Consulting | Use Case Discovery, Workflow Optimization |
+| Agile Delivery | Backlog Management, Sprint Planning, UAT |
+| Product Analytics | KPI Frameworks, Funnel and ROI Analysis |
 
-## 💡 Available for Consulting & Freelance Projects
+---
 
-- Fractional Product Management
-- Technical Product Ownership
-- Product Strategy and Roadmap Development
-- PRD, BRD and Functional Documentation
-- User Stories and Acceptance Criteria
-- MVP Planning and Product Discovery
-- SaaS Product Consulting
-- E-commerce and Shopify Consulting
-- AI and Automation Product Strategy
-- API Integration Planning
-- Agile and Scrum Delivery
-- Business Process Optimization
-- Product Analytics and KPI Frameworks
-
-## 🎓 Education & Certifications
+## Education & Certifications
 
 - Bachelor of Computer Applications (BCA)
 - Certified Scrum Product Owner (CSPO)
@@ -195,33 +196,54 @@ Case studies will focus on business problems, product strategy, customer journey
 - Lean Six Sigma Green Belt
 - Lean Six Sigma Yellow Belt
 
-## 🏆 Awards & Recognition
+---
+
+## Awards & Recognition
 
 - The Hidden Gem Award — Techblocks, 2025
 - Dashing Debut Award — Quest Retail, 2023
 - Golden Holiday Annual Award — Fareportal, 2021
 
-## 🔍 Open to Opportunities
+---
+
+## Open to Professional Opportunities
 
 - Senior Product Manager
+- Principal / Group Product Manager
 - Technical Product Manager
-- Lead Product Manager
-- Group Product Manager
-- Senior Product Owner
 - Product Engineering Leader
 - Associate Director — Product Management
 - Director — Digital Products
 - AI Product Manager
 - Digital Transformation Leader
-- Product Management
+- Fractional Product & Project Management Consultant
 
-## 🤝 Let's Connect
+**Availability:** Immediate Joiner
+
+**Preferred Location:** Gurugram / Delhi NCR
+
+**Open to:** PAN India, Remote, Hybrid and Work from Office
+
+**Engagement Type:** Full-Time, Contract and Freelance Consulting
+
+---
+
+## Portfolio Disclaimer
+
+This portfolio includes anonymized professional case studies, reconstructed product management artifacts and independently designed solution concepts.
+
+Illustrative roadmaps, timelines, priorities and execution statuses do not represent actual client delivery commitments. Proposed capabilities are distinguished from completed implementations.
+
+---
+
+## Let's Connect
 
 - LinkedIn: [Pranab Sarkar](https://www.linkedin.com/in/pranab-sarkar-0b588446/)
 - Email: [pranab.sarkar2008@gmail.com](mailto:pranab.sarkar2008@gmail.com)
-- GitHub: [pranabsarkar2008-boop](https://github.com/pranabsarkar2008-boop)
+- GitHub: [Professional Profile](https://github.com/pranabsarkar2008-boop)
+- Portfolio: [Product Management Case Studies](https://github.com/pranabsarkar2008-boop/product-management-portfolio)
 - Location: New Delhi, India
 
 ---
 
-**Turning complex business challenges into scalable digital products, intelligent automation and measurable business outcomes.**
+**Transforming business challenges into scalable digital products, intelligent automation and measurable business outcomes.**
